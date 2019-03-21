@@ -1,8 +1,11 @@
 Request multiminerapp website for supported miner download links (need to set "user-agent" to "MultiMiner/V3-Example" in header):
+
 **URL**: http://www.multiminerapp.com/miners?platform=win32
+
 **Currently available miners**:
 
-`[
+```json
+[
     {
         "Name": "AZNSGMiner",
         "Version": "4.2.1",
@@ -87,4 +90,5 @@ Request multiminerapp website for supported miner download links (need to set "u
         "Patch": "r.1",
         "Url": "http://www.multiminerapp.com/miners/get?file=Vertminer-0.5.3-r.1-win32.zip"
     }
-]`
+]
+```
